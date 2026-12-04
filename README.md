@@ -36,7 +36,7 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1013" height="714" alt="Screenshot 2026-12-01 155803" src="https://github.com/user-attachments/assets/c6b028bc-56bc-4dc5-bb69-0c55e0e7d7c5" />
+<img width="876" height="616" alt="Screenshot 2026-12-04 221439" src="https://github.com/user-attachments/assets/996f4059-9b6b-4ffb-8e73-cd6324ba13e0" />
 
  
  ## RESULT
